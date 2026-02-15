@@ -1,6 +1,6 @@
 # PROJ-1: Krypto-Analyse-Dashboard
 
-> **Status:** Planned
+> **Status:** In Progress
 > **Priority:** P0 (MVP)
 > **Created:** 2026-02-15
 > **Tech Stack:** Python, Streamlit, ccxt, pandas, pandas_ta, plotly, google-generativeai, python-dotenv, numpy
