@@ -12,7 +12,8 @@
 
 | ID | Feature | Status | Spec | Created |
 |----|---------|--------|------|---------|
+| PROJ-1 | Krypto-Analyse-Dashboard | Planned | [Spec](PROJ-1-crypto-analysis-dashboard.md) | 2026-02-15 |
 
 <!-- Add features above this line -->
 
-## Next Available ID: PROJ-1
+## Next Available ID: PROJ-2
